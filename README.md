@@ -2,7 +2,18 @@
 
 > **Proyecto Final — Sistemas Embebidos**  
 > Tecnologico de Estudios Superiores | Ingenieria en Sistemas Computacionales  
-> Alumno: Jesus Armando Martinez | jesusmtzrbl@gmail.com
+
+## Equipo de Desarrollo
+
+| Integrante          | Rol / Actividades asignadas |
+|---------------------|-----------------------------|
+| Jesus Armando Martinez | Desarrollo principal: port del motor PrBoom a Arduino framework, driver SPI del display ILI9341, implementacion de flash mapping para WADs, sistema de video (`i_video_arduino.c`), acceso a sistema (`i_system_arduino.c`), punto de entrada FreeRTOS (`main.cpp`), configuracion de PlatformIO y tabla de particiones |
+| Pablo               | Recoleccion y adquisicion de materiales: ESP32-S3-N16R8, pantalla ILI9341, botones, cables y protoboard |
+| Ana Maria           | Documentacion: redaccion del README, descripcion tecnica del proyecto y guia de instalacion |
+| Ygael               | Documentacion: apoyo en la redaccion del README y revision de la guia de uso |
+| Abraham             | Pruebas y verificacion: testing del firmware en hardware real, validacion de conexiones, reporte de errores |
+
+---
 
 ---
 
