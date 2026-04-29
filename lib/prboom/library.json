@@ -1,0 +1,16 @@
+{
+    "name": "prboom",
+    "version": "2.5.0",
+    "description": "PrBoom DOOM Engine",
+    "keywords": "doom, game, engine",
+    "build": {
+        "flags": [
+            "-Iinclude",
+            "-DHAVE_CONFIG_H",
+            "-w"
+        ],
+        "srcFilter": [
+            "+<*.c>"
+        ]
+    }
+}

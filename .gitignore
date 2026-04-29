@@ -1,0 +1,14 @@
+# PlatformIO build artifacts
+.pio/
+
+# WAD files - binarios grandes
+# doom2.wad es un archivo comercial, NO incluir en el repo
+doom2.wad
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db

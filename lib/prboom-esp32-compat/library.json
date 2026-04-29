@@ -1,0 +1,20 @@
+{
+    "name": "prboom-esp32-compat",
+    "version": "1.0.0",
+    "description": "ESP32 compatibility layer for PrBoom",
+    "keywords": "doom, esp32, compatibility",
+    "dependencies": {
+        "prboom": "*"
+    },
+    "build": {
+        "flags": [
+            "-Iinclude",
+            "-I../prboom/include",
+            "-DHAVE_CONFIG_H",
+            "-w"
+        ],
+        "srcFilter": [
+            "+<*.c>"
+        ]
+    }
+}

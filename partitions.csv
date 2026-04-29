@@ -1,0 +1,6 @@
+# Name,   Type, SubType, Offset,   Size, Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x100000,
+iwad,     0x42, 0x06,    0x120000, 0xE80000,
+pwad,     0x42, 0x07,    0xFA0000, 0x60000,
